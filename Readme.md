@@ -94,3 +94,7 @@ Puoi anche eseguire un test specifico:
 ```bash
 bin/phpunit tests/TaskApiTest.php --filter="testGetTasksPublicEndpoint"
 ```
+### 8. Esegui phpstan per la correzione e la pulizia del codice
+
+```bash
+./vendor/bin/phpstan 
