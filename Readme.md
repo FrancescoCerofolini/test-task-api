@@ -18,7 +18,7 @@ Questo progetto implementa un **sistema di crud task** con **API REST in Symfony
 
 ## Descrizione
 
-All'interno della parte iniziale della pagina di documentazione api /api sono suggerite le credenziali per l'utente di test ["demo@example.com"/"password"] che serve a effettuare il test sulle rotte con metodo POST e PATCH tramite autenticazione in JWT. Per comodità ho utilizzato Docker soltanto per la configurazione del db lasciando i miei file di configurazione .env e le chiavi pubbliche a private del token jwt per evitare di doverle richieare e riconfigurare, ma sarà quindi necessario installare queste dipendenze ed eseguire i passaggi sotto per avviare il progetto in locale
+All'interno della parte iniziale della pagina di documentazione api /api sono suggerite le credenziali per l'utente di test ["demo@example.com"/"password"] che serve a effettuare il test sulle rotte con metodo POST e PATCH tramite autenticazione in JWT. Per comodità ho utilizzato Docker soltanto per la configurazione del db lasciando i miei file di configurazione .env per evitare di doverlo riconfigurare, ma sarà quindi necessario installare queste dipendenze ed eseguire i passaggi sotto per avviare il progetto in locale
 
 
 ---
@@ -73,6 +73,14 @@ bin/console doctrine:schema:update --dump-sql  --force --env=test
 bin/console doctrine:fixtures:load
 bin/console doctrine:fixtures:load --env=test
 ```
+
+
+### 6. Crea le chiavi JWT per autenticazione
+
+```bash
+bin/console lexik:jwt:generate-keypair
+```
+
 
 ### 6. Avvia il server di sviluppo
 
