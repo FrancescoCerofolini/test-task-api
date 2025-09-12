@@ -1,3 +1,9 @@
+####> normalmente non vanno pushati questi codici ma per evitare pro
+
+!.env
+!.env.dev
+!.env.test
+
 
 ###> symfony/framework-bundle ###
 /.env.local
@@ -10,7 +16,7 @@
 ###< symfony/framework-bundle ###
 
 ###> lexik/jwt-authentication-bundle ###
-/config/jwt/*.pem
+!/config/jwt/*.pem
 ###< lexik/jwt-authentication-bundle ###
 
 ###> phpunit/phpunit ###
