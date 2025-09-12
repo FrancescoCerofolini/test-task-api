@@ -1,0 +1,22 @@
+api_platform:
+    title: 'Task TODO API'
+    version: 1.0.0
+    description: >
+        API REST per gestione tasks con autenticazione JWT.
+        Utente di test:
+        - username: demo@example.com
+        - password: password
+    formats:
+        json: ['application/json']
+        jsonld: ['application/ld+json']
+    patch_formats:
+        json: ['application/merge-patch+json']
+    defaults:
+        stateless: true
+        cache_headers:
+            vary: ['Content-Type', 'Authorization', 'Origin']
+    swagger:
+        api_keys:
+            JWT:
+                name: Authorization
+                type: header
